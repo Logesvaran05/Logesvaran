@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logesvaran Sivalingam portfolio</title>
+<meta name="claude:search" content="Personal portfolio page of a senior full-stack developer, technical lead and solution architect. Lists selected projects, skills, experience and contact details for freelance clients. Clean single-page layout with a deep indigo accent. Also called a developer resume site or freelance profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: single left-aligned column, ruled sections, project grid. */
+:root{
+  --bg:#f6f7fb; --surface:#ffffff; --ink:#14172b; --muted:#566079; --line:#dde1ee; --accent:#3a3fd1; --accent-ink:#ffffff;
+  --display:'Sora',system-ui,sans-serif; --body:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1020; --surface:#161931; --ink:#eceffa; --muted:#9aa3c2; --line:#272b4a; --accent:#8b90ff; --accent-ink:#0e1020; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1020; --surface:#161931; --ink:#eceffa; --muted:#9aa3c2; --line:#272b4a; --accent:#8b90ff; --accent-ink:#0e1020; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header.top{padding:56px 0 40px;border-bottom:1px solid var(--line)}
+.kicker{font:500 13px var(--mono);color:var(--accent);letter-spacing:.04em;margin:0 0 14px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;letter-spacing:-.02em}
+.role{font-size:clamp(18px,2.6vw,22px);color:var(--muted);margin:12px 0 0}
+.lead{max-width:65ch;margin:22px 0 0;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:36px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.fact b{display:block;font:700 26px var(--display)}
+.fact span{color:var(--muted);font-size:14px}
+</style>
+<header class="top"><div class="wrap">
+  <p class="kicker">Kuala Lumpur, Malaysia · available for freelance</p>
+  <h1>Logesvaran Sivalingam</h1>
+  <p class="role">Technical Lead and Solution Architect</p>
+  <p class="lead">Full-stack engineer with 11+ years building enterprise systems in banking and payments. I design the architecture, write the Java, Node.js and React code, and ship it on AWS. Lately I build agentic AI products: RAG pipelines, LLM tool calling and computer vision.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:logesvaran@qactsai.org">Email me</a>
+    <a class="btn ghost" href="https://github.com/Logesvaran05">GitHub</a>
+    <a class="btn ghost" href="https://qactsai.com">qactsai.com</a>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>11+ yrs</b><span>Enterprise full-stack development</span></div>
+    <div class="fact"><b>Java · Node.js</b><span>Backends and REST APIs</span></div>
+    <div class="fact"><b>React · Angular</b><span>Frontend applications</span></div>
+    <div class="fact"><b>AWS · Azure</b><span>Cloud, Docker, CI/CD</span></div>
+  </div>
+</div></header>
+
+<style>
+section.s{padding:44px 0;border-bottom:1px solid var(--line)}
+section.s h2{font-size:24px;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:65ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card h3{font-size:18px}
+.card p{margin:0}
+.tag{align-self:flex-start;font:500 12px var(--mono);color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.stack{margin-top:auto;font:400 13px var(--mono);color:var(--muted)}
+</style>
+<section class="s"><div class="wrap">
+  <h2>Selected projects</h2>
+  <p class="sub">Products I design and build end to end through my company, Quantum AI Code Tech Service (QACTS).</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">AI platform</span>
+      <h3>ManufactureAI (QACTS Manufacturing Cloud)</h3>
+      <p>An agentic AI platform for manufacturing SMEs. It combines predictive maintenance, computer vision and retrieval-augmented answers over plant knowledge, to streamline workflows and support decisions. Runs as cloud SaaS or on-premise, including air-gapped sites.</p>
+      <p class="stack">Python · RAG · YOLO · LLM agents · Spring Boot</p>
+    </article>
+    <article class="card">
+      <span class="tag">Education</span>
+      <h3>EduSuite</h3>
+      <p>A cloud-based school management system that digitises administration for schools, with JWT-secured access.</p>
+      <p class="stack">Java · Spring Boot · Angular · React · JWT</p>
+    </article>
+    <article class="card">
+      <span class="tag">Fintech</span>
+      <h3>MerchantIQ API</h3>
+      <p>A Spring Boot analytics system for fintech, built as a portfolio project on top of my payments background.</p>
+      <p class="stack">Java · Spring Boot · REST</p>
+    </article>
+    <article class="card">
+      <span class="tag">In planning</span>
+      <h3>QafinAi</h3>
+      <p>An accounting and finance analysis app planned for subscription, with cloud and local install options. Architecture is defined; development is starting.</p>
+      <p class="stack">React · Vite · TypeScript · Spring Boot · FastAPI</p>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.skills h3{font:600 14px var(--mono);color:var(--accent);margin-bottom:8px}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.skills li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:14px}
+</style>
+<section class="s"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="sub">Python and JavaScript on the same stack, from API to UI to deployment.</p>
+  <div class="skills">
+    <div><h3>Backend</h3><ul><li>Java</li><li>Spring Boot</li><li>Node.js</li><li>NestJS</li><li>Python</li><li>FastAPI</li><li>REST APIs</li></ul></div>
+    <div><h3>Frontend</h3><ul><li>React</li><li>Angular</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li></ul></div>
+    <div><h3>Cloud and delivery</h3><ul><li>AWS</li><li>Azure</li><li>Docker</li><li>CI/CD</li><li>Git</li><li>Ansible</li></ul></div>
+    <div><h3>AI engineering</h3><ul><li>LLMs</li><li>RAG</li><li>AI agents</li><li>LangChain4j</li><li>Spring AI</li><li>Ollama</li><li>YOLO</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0}
+.when{font:400 13px var(--mono);color:var(--muted);padding-top:3px}
+.job h3{font-size:18px}
+.job .org{color:var(--muted);margin:2px 0 8px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin:4px 0;max-width:65ch}
+.clients{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.clients span{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:4px 12px;font-size:14px}
+@media (max-width:620px){.job{grid-template-columns:1fr}}
+</style>
+<section class="s"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="sub">Current role, previous lead role and the clients I have delivered for.</p>
+  <div class="job">
+    <div class="when">Jan 2026 – present</div>
+    <div>
+      <h3>Technical Lead and Solution Architect</h3>
+      <p class="org">Quantum AI Code Tech Service (M) Sdn Bhd (QACTS)</p>
+      <ul>
+        <li>Lead design and development of the Manufacturing Agentic AI Platform and a School Management System.</li>
+        <li>Define architecture, technology selection, database design and development standards.</li>
+        <li>Build backend services and REST APIs in Java, Spring Boot and Node.js, with React and Angular frontends.</li>
+        <li>Implement LLM and AI agent orchestration for real business workflows, and use AI-assisted development to speed up coding, debugging, testing and reviews.</li>
+        <li>Run infrastructure and deployments on AWS with Docker and CI/CD pipelines.</li>
+        <li>Turn business requirements into specifications, roadmaps and MVPs, and work with prospective clients to validate them.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="job">
+    <div class="when">Before QACTS</div>
+    <div>
+      <h3>Full-Stack Tech Lead</h3>
+      <p class="org">NETS Singapore</p>
+      <ul><li>Led full-stack delivery on payment-related banking modules with Java Spring Boot, Angular and AWS.</li></ul>
+    </div>
+  </div>
+  <p class="sub" style="margin:20px 0 0">Enterprise clients served over my career:</p>
+  <div class="clients"><span>Petronas</span><span>Great Eastern Life Insurance</span><span>Google</span><span>Rakuten Trade</span><span>Bestinet</span><span>NETS Singapore</span></div>
+</div></section>
+
+<style>
+footer.f{padding:44px 0 64px}
+footer h2{font-size:24px;margin-bottom:10px}
+footer p{margin:6px 0;max-width:65ch}
+.mono{font-family:var(--mono)}
+</style>
+<footer class="f"><div class="wrap">
+  <h2>Work with me</h2>
+  <p>Tell me about the project, the stack and the timeline. I reply with an estimate and a start date.</p>
+  <p>Email: <a class="mono" href="mailto:logesvaran@qactsai.org">logesvaran@qactsai.org</a></p>
+  <p>GitHub: <a href="https://github.com/Logesvaran05">github.com/Logesvaran05</a></p>
+  <p>Company: <a href="https://qactsai.com">qactsai.com</a> · Quantum AI Code Tech Service (M) Sdn Bhd, Kuala Lumpur</p>
+</div></footer>
+</body>
+</html>
